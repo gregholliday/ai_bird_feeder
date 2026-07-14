@@ -8,22 +8,33 @@ This roadmap defines the planned evolution of the AI Bird Feeder project. It is 
 
 # Phase 1 – Foundation
 
+**Status:** IN Progress
+
 Objective: Build a reliable proof-of-concept.
 
 Deliverables:
 
-* Raspberry Pi 5 operational
-* IMX477 and OV5647 camera integration
-* GPS integration
-* Local image capture
-* Motion/bird detection
-* Secure image transfer
-* Homelab inference
-* MQTT messaging
-* Local configuration
-* Engineering documentation
-* Git repository
-* Knowledge Base
+## Completed
+
+- Git repository and directory structure
+- Foundational project documentation
+- Approved SRS v1.4
+- Open WebUI Knowledge Base
+- Raspberry Pi 5 camera detection and initial hardware validation
+
+## In Progress
+
+- System Architecture Document
+
+## Planned
+
+- Camera capture service
+- Motion or bird-presence detection
+- Local event buffering
+- Secure image transfer
+- Production inference service
+- MQTT messaging
+- Failure recovery testing
 
 Success Criteria
 
@@ -35,6 +46,8 @@ Success Criteria
 ---
 
 # Phase 2 – Production Bird Feeder
+
+**Status:** Planned
 
 Objective: Produce a dependable outdoor appliance.
 
@@ -54,9 +67,9 @@ Deliverables
 
 # Phase 3 – Intelligent Wildlife Platform
 
-Objective
+**Status:** Planned
 
-Expand the system beyond simple bird identification.
+Objective: Expand the system beyond simple bird identification.
 
 Potential capabilities
 
@@ -71,6 +84,8 @@ Potential capabilities
 ---
 
 # Phase 4 – Outdoor AI Platform
+
+**Status:** Planned
 
 Long-term expansion
 
